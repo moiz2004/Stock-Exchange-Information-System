@@ -163,7 +163,8 @@ The application uses Financial Modeling Prep (FMP) endpoints:
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/Stock_Exchange.git
+git clone https://github.com/moiz2004/Stock-Exchange-Information-System
+.git
 ```
 
 2. Open the project in NetBeans.
@@ -177,7 +178,7 @@ FmpApiFetcher.java
 Replace:
 
 ```java
-private final String apiKey = "YOUR_API_KEY";
+private final String apiKey = "USE_YOUR_OWN_API_KEY";
 ```
 
 4. Build the project.
